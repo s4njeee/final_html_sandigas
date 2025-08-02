@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Irish+Grover&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            font-family: Inter;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .top{
+        background: #000000;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 2rem 0px 2rem;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+        }
+        .lord{
+            display: flex;
+            font-size: 24px;
+            font-family: "irish grover";
+            width: 149px;
+        }
+        .lords {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            
+        }
+        .buttons > button{
+            margin-right: 50px;
+            border-radius: 20px;
+            padding: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+            border: none;
+        }
+        .shop{
+            display: flex;
+            align-items: center;
+        }
+        .shop > img {
+            margin-left: 50px;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+
+        .faq {
+            max-width: 700px;
+            margin: auto;
+            text-align: left;
+            font-size: 16px;
+            line-height: 1.6;
+    }
+
+    .faq p {
+        margin: 15px 0;
+        color: #666;
+        text-align: center;
+    }
+
+    .faq strong {
+        color: #333;
+    }
+
+    .faq a {
+        color: #3975a6;
+        text-decoration: none;
+    }
+
+    .faq a:hover {
+        text-decoration: underline;
+    }
+
+    /* Responsive design */
+    @media (max-width: 600px) {
+    body {
+            padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .faq {
+        font-size: 14px;
+    }
+    }
+    @media (max-width: 768px) {
+            .top {
+            font-size: 24px;
+        }
+
+        .buttons, button {
+            font-size: 10px;
+    
+        }
+
+        img, .shop {
+            padding: 0 10px;
+        }
+        .lord, .lords{
+            font-size: 14px;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="top">
+        <div class="lords"><p class="lord">Lord Coffin Company</p>
+            <img class="rect" src="Rectangle 2.png" alt="">
+        </div>
+        <div class="buttons">
+            <button><b><a href="index.html">Home</a></b></button>
+            <button><a href="Guides.html">Guides</a></button>
+            <button> <a href="About.html">About</a></button>
+            <button><a href="shop.html">Shop</a></button>
+            <button>FAQs</button>
+            <button><a href="Contact.html">Contact</a></button>
+        </div>
+        <div class="shop">
+            <img src="Shopping cart (1).png" alt="">
+            <img src="Group 13.png" alt="">
+        </div>
+    </div>
+    <h1>FAQs</h1>
+    <div class="faq">
+      <p><strong>Are there any additional fees to pay?</strong> – No delivery is free, no VAT to pay</p>
+      <p><strong>How Fast is Delivery?</strong> – Will be with you within 2 working days from receipt of order</p>
+      <p><strong>Can you supply bulk Orders?</strong> – Yes please contact to discuss</p>
+      <p><strong>Do you Ship International?</strong> – Yes, please contact direct to discuss, however shipping is higher and this will not be free</p>
+      <p><strong>Can they be stored for later?</strong> – Yes, the package is shipped in another cardboard box and as long as kept dry this will last</p>
+      <p><strong>Do you Sell direct to trade?</strong> – Yes, please contact to discuss</p>
+      <p><a href="#">Struggling with Payment? – Contact to discuss bespoke payment terms or plan</a></p>
+    </div>
+</body>
+</html>

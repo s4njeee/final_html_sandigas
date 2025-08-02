@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lord Coffin Company - Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Irish+Grover&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter';
+            justify-content: center;
+        }
+
+        body {
+            background: #ffffff;
+            min-height: 100vh;
+        }
+
+        /* Header Styles */
+        .header {
+            background: #000000;
+            border-radius: 0 0 20px 20px;
+            padding: 25px 20px 20px;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-family: "Irish Grover";
+            font-size: 24px;
+            font-weight: 400;
+            margin-right: 15px;
+            width: 150px;
+        }
+
+        .divider {
+            background: #d9d9d9;
+            width: 1px;
+            height: 62px;
+            margin: 0 15px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-self: center;
+        }
+
+        .nav-button {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 4px 8px;
+            color: #000000;
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            justify-self: center;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .current-page {
+            font-weight: 700;
+        }
+
+        .cart-icon {
+            margin-left: auto;
+            width: 28px;
+            height: 28px;
+        }
+
+        /* Main Content */
+        .main-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 30px 0;
+        }
+
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-method {
+            flex: 1;
+            min-width: 250px;
+            max-width: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            background: #f5f5f5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .contact-title {
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .contact-details {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        .footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 15px;
+            }
+
+            .divider {
+                display: none;
+            }
+
+            .nav-links {
+                width: 100%;
+                justify-content: space-between;
+                margin-top: 15px;
+            }
+
+            .cart-icon {
+                margin-left: 0;
+                margin-top: 15px;
+            }
+
+            .contact-method {
+                min-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .main-title {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Lord Coffin Company</div>
+        <div class="divider"></div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="Guides.html" class="nav-button">Guides</a>
+            <a href="About.html" class="nav-button">About</a>
+            <a href="shop.css" class="nav-button">Shop</a>
+            <a href="FAQs.html" class="nav-button">FAQs</a>
+            <a href="#" class="nav-button current-page">Contact</a>
+        </nav>
+        <img class="cart-icon" src="Group 13.png" alt="Shopping Cart">
+    </header>
+
+    <main>
+        <h1 class="main-title">Contact Us</h1>
+        
+        <div class="contact-container">
+            <div class="contact-method">
+                <img class="contact-icon" src="email.png" alt="Email">
+                <h2 class="contact-title">Email us at:</h2>
+                <p class="contact-details">@lordcoffincompany.com</p>
+            </div>
+            
+            <div class="contact-method">
+                <img class="contact-icon" src="location.png" alt="Address">
+                <h2 class="contact-title">Write to us at:</h2>
+                <p class="contact-details">Lord Coffin Company, Libertad, Bogo City, Cebu</p>
+            </div>
+            
+            <div class="contact-method">
+                <img class="contact-icon" src="call.png" alt="Phone">
+                <h2 class="contact-title">Call us on:</h2>
+                <p class="contact-details">
+                    Office – 01656 479069<br><br>
+                    janjan – 07584063849
+                </p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,242 @@
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: "Inter";
+    background: #ffffff;
+  }
+  
+  .shop {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  /* Header Styles */
+  .shop-header {
+    background: #000000;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .logo {
+    color: #ffffff;
+    font-family: "Irish Grover";
+    font-size: 24px;
+    font-weight: 400;
+    width: 150px;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .nav-item {
+    color: #000000;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 5px 15px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-item.active {
+    font-weight: 800;
+    font-family: "Inter-ExtraBold", sans-serif;
+  }
+  
+  .nav-item:hover {
+    transform: translateY(-2px);
+  }
+  
+  .cart-icon {
+    display: flex;
+    align-items: center;
+  }
+  
+  .shopping-cart {
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .shopping-cart:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Main Content Styles */
+  .shop-main {
+    flex: 1;
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  
+  /* Product Section Styles */
+  .product-section {
+    margin-bottom: 40px;
+  }
+  
+  .section-title {
+    color: #000000;
+    text-align: center;
+    font-family: "Inter-Medium", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 20px 0;
+  }
+  
+  .section-description {
+    color: #999999;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: center;
+  }
+  
+  .product-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 300px;
+    width: 100%;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  
+  .product-title {
+    color: #000000;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+  }
+  
+  .product-price {
+    color: #000000;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 15px;
+  }
+  
+  .product-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .btn-buy, .btn-cart {
+    border: none;
+    border-radius: 10px;
+    padding: 5px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-buy {
+    background: #000000;
+    color: #ffffff;
+  }
+  
+  .btn-cart {
+    background: #333333;
+    color: #ffffff;
+  }
+  
+  .btn-buy:hover, .btn-cart:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .shop-header {
+      flex-direction: column;
+      padding: 15px;
+    }
+    
+    .nav {
+      gap: 10px;
+    }
+    
+    .product-grid {
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+    
+    .section-title {
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .nav {
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+    
+    .nav-item {
+      width: 100%;
+      text-align: center;
+    }
+    
+    .product-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .product-card {
+      max-width: 100%;
+    }
+    
+    .product-actions {
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .btn-buy, .btn-cart {
+      width: 100%;
+    }
+  }
